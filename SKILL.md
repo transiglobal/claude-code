@@ -1,5 +1,6 @@
 ---
 name: claude-code
+upstream: clawhub: hw10181913/claude-code
 description: |
   Claude Code integration for OpenClaw. This skill provides interfaces to:
   - Query Claude Code documentation from https://code.claude.com/docs
