@@ -719,3 +719,162 @@ Next Steps:
 
 if __name__ == "__main__":
     main()
+
+# ============================================================================
+# Spec-Kit Documentation (Added 2026-02-11)
+# ============================================================================
+
+SPEC_KIT_DOCS = {
+    "spec-kit": {
+        "title": "Spec-Driven Development with Spec-Kit",
+        "content": """
+# 🚀 Spec-Driven Development with Spec-Kit
+
+## What is Spec-Driven Development?
+
+Spec-Driven Development flips traditional coding:
+- Specifications become **executable**
+- Define "what" before "how"
+- Multi-step refinement instead of one-shot generation
+- AI-optimized workflow
+
+## Quick Start
+
+### Install Spec-Kit CLI
+```bash
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+specify check
+```
+
+### Initialize Project
+```bash
+specify init my-project --ai claude
+```
+
+## 7-Step Workflow
+
+1. **Install CLI**: `uv tool install specify-cli --from git+https://github.com/github/spec-kit.git`
+
+2. **Constitution**: `/speckit.constitution` - Set project principles
+
+3. **Specify**: `/speckit.specify` - Define what to build
+
+4. **Clarify**: `/speckit.clarify` - Address ambiguities
+
+5. **Plan**: `/speckit.plan` - Choose tech stack
+
+6. **Tasks**: `/speckit.tasks` - Generate task list
+
+7. **Implement**: `/speckit.implement` - Build!
+
+## Available Commands
+
+### Core Commands
+- `/speckit.constitution` - Project principles
+- `/speckit.specify` - Requirements
+- `/speckit.plan` - Technical plan
+- `/speckit.tasks` - Task breakdown
+- `/speckit.implement` - Execute
+
+### Optional Commands
+- `/speckit.clarify` - Clarification
+- `/speckit.analyze` - Consistency check
+- `/speckit.checklist` - Quality validation
+
+## Real Example: Todo App
+
+```bash
+specify init todo-app --ai claude
+# In Claude Code:
+/speckit.constitution  # Design principles
+/speckit.specify      # "Beautiful todo app with paper cards"
+/speckit.plan         # "Vanilla HTML/CSS/JS, LocalStorage"
+/peckit.tasks
+/speckit.implement
+```
+
+## Resources
+- GitHub: https://github.com/github/spec-kit
+- Guide: https://github.com/github/spec-kit/blob/main/spec-driven.md
+"""
+    },
+    
+    "spec-driven": {
+        "title": "Spec-Driven Development Philosophy",
+        "content": """
+# Spec-Driven Development Philosophy
+
+## Core Principles
+
+1. **Intent-Driven**: What before how
+2. **Rich Specs**: Guardrails and principles
+3. **Multi-Step**: Iteration over one-shot
+4. **AI-Native**: Leverage AI capabilities
+
+## Benefits
+
+✅ Structured process
+✅ Quality built-in
+✅ Parallel exploration
+✅ Automatic documentation
+✅ Reproducible workflow
+
+## When to Use
+
+- Complex features
+- Team collaboration
+- Quality-critical projects
+- AI-assisted development
+"""
+    },
+    
+    "specify-cli": {
+        "title": "Specify CLI Reference",
+        "content": """
+# Specify CLI Commands
+
+## Installation
+```bash
+uv tool install specify-cli --from git+https://github.com/github/spec-kit.git
+```
+
+## Commands
+
+### init
+```bash
+specify init <PROJECT_NAME> --ai claude
+specify init . --ai claude
+specify init . --ai claude --force
+```
+
+### check
+```bash
+specify check  # Verify tools installed
+```
+
+## Slash Commands (in Claude Code)
+
+- `/speckit.constitution` - Create principles
+- `/speckit.specify` - Define requirements
+- `/speckit.plan` - Technical planning
+- `/speckit.tasks` - Task breakdown
+- `/speckit.implement` - Build!
+
+## Project Structure
+```
+.specify/
+├── memory/constitution.md
+├── scripts/
+├── specs/
+│   └── 001-feature/
+│       ├── spec.md
+│       ├── plan.md
+│       └── tasks.md
+└── templates/
+```
+"""
+    }
+}
+
+# Add Spec-Kit docs to main DOCUMENTATION
+DOCUMENTATION.update(SPEC_KIT_DOCS)
